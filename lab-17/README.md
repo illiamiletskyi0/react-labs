@@ -1,4 +1,4 @@
-![lab-17](https://github.com/illa-j/react-labs/actions/workflows/lab-17.yml/badge.svg)
+![lab-17](https://github.com/illiamiletskyi0/react-labs/actions/workflows/lab-17.yml/badge.svg)
 
 # ЛР-17. Тестування React-компонентів і TypeScript
 
